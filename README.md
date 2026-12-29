@@ -1,2 +1,2 @@
 # python.1
-This is a python class
+This is a python class.
